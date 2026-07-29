@@ -1,0 +1,20 @@
+# Build artifacts
+terraform-provider-clickops
+/dist/
+
+# Terraform — never commit state; this provider must never put secrets there anyway
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+crash.log
+
+# Failure screenshots of the console mid-tantrum
+clickops-screenshots/
+
+# Local agent tooling / editor / env — not part of the project
+.claude/
+.mcp.json
+.venv/
+.DS_Store
